@@ -21,7 +21,7 @@ def handle_orders():
         data = request.get_json() or {}
         item = data.get("item")
         price = data.get("price", 0)
-        if not item or price <= 0:
+        if not item:
             return jsonify({"error": "Invalid order"}), 400
         order = {"id": len(orders) + 1, "item": item, "price": price}
         orders.append(order)
