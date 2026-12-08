@@ -1,6 +1,6 @@
 services:
   web:
     build: .
-    image: mini-order-tracker:v1.1
+    image: mini-order-tracker:v1.2
     ports:
       - "5000:5000"
